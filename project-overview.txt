@@ -1,0 +1,4 @@
+AWS S3 Static Website Project
+
+Task 1: Define S3 bucket configuration.
+Task 2: Document the project overview.
