@@ -1,0 +1,4 @@
+Project: AWS S3 Static Website
+Bucket Name: my-demo-static-website
+Versioning: Enabled
+Public Access: Blocked
